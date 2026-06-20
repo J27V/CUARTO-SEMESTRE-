@@ -1,99 +1,273 @@
 <!DOCTYPE html>
+
 <html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Tienda Hogar Elegante</title>
+    <title>Hogar Elegante</title>
+
+```
+<!-- Bootstrap -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- CSS Personalizado -->
+<link rel="stylesheet" href="style.css">
+```
+
 </head>
 
 <body>
 
-    <header>
-        <h1>Tienda Hogar Elegante</h1>
-    </header>
+```
+<!-- HEADER -->
+<header>
+    <h1>Hogar Elegante</h1>
+    <p>Diseño, decoración y organización para cada rincón de tu hogar.</p>
+</header>
 
-    <nav>
-        <a href="#inicio">Inicio</a> |
-        <a href="#quienes">Quiénes Somos</a> |
-        <a href="#productos">Productos</a> |
-        <a href="#contacto">Contacto</a>
-    </nav>
+<!-- MENÚ -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
 
-    <main>
+        <a class="navbar-brand" href="#">Hogar Elegante</a>
 
-        <section id="inicio">
-            <h2>Inicio</h2>
-            <p>Bienvenido a nuestra tienda de productos para el hogar.</p>
-        </section>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
 
-        <section id="quienes">
-            <h2>Quiénes Somos</h2>
-            <p>Somos un emprendimiento dedicado a ofrecer artículos útiles y accesibles para el hogar.</p>
-        </section>
+        <div class="collapse navbar-collapse" id="menu">
 
-        <section id="productos">
-            <h2>Servicios o Productos</h2>
+            <ul class="navbar-nav ms-auto">
 
-            <article>
-                <ul>
-                    <li>Organizadores para cocina</li>
-                    <li>Decoración para el hogar</li>
-                    <li>Utensilios para cocina</li>
-                    <li>Accesorios decorativos</li>
-                    <li>Artículos de limpieza</li>
-                    <li>Regalos especiales</li>
-                </ul>
-            </article>
-        </section>
+                <li class="nav-item">
+                    <a class="nav-link" href="#inicio">Inicio</a>
+                </li>
 
-        <section>
-            <h2>Video Informativo</h2>
+                <li class="nav-item">
+                    <a class="nav-link" href="#quienes">Quiénes Somos</a>
+                </li>
 
-            <iframe width="560" height="315"
-                src="https://youtu.be/S1M2bW9peew?si=9e-UG86lQ1B7gWSa"
-                title="Video Informativo"
-                allowfullscreen>
-            </iframe>
+                <li class="nav-item">
+                    <a class="nav-link" href="#productos">Productos</a>
+                </li>
 
-            <h3>Redes Sociales</h3>
+                <li class="nav-item">
+                    <a class="nav-link" href="#ubicacion">Ubicación</a>
+                </li>
 
-            <a href="https://www.facebook.com" target="_blank">Abrir Facebook</a><br><br>
+                <li class="nav-item">
+                    <a class="nav-link" href="#contacto">Contacto</a>
+                </li>
 
-            <a href="https://www.tiktok.com" target="_blank">Abrir TikTok</a><br><br>
+            </ul>
 
-            <a href="https://www.instagram.com" target="_blank">Abrir Instagram</a>
-        </section>
+        </div>
+    </div>
+</nav>
 
-        <section id="contacto">
-            <h2>Contacto</h2>
+<main>
 
-            <p>Correo: contacto@hogarelegante.com</p>
-            <p>Teléfono: +593 99 123 4567</p>
-            <p>Dirección: Quito, Ecuador</p>
+    <!-- INICIO -->
+    <section id="inicio" class="hero">
+        <div class="container">
+            <h2>Bienvenidos a Hogar Elegante</h2>
 
             <p>
-                <a href="https://www.facebook.com" target="_blank">Facebook</a> |
-                <a href="https://www.instagram.com" target="_blank">Instagram</a> |
-                <a href="https://www.tiktok.com" target="_blank">TikTok</a>
+                Encuentra productos modernos, prácticos y elegantes
+                para decorar y organizar tu hogar.
             </p>
-                <h3>Ubicación</h3>
 
-    <iframe
-        src="https://www.google.com/maps?q=Quito,Ecuador&output=embed"
-        width="600"
-        height="450"
-        allowfullscreen>
-    </iframe>
+            <a href="#productos" class="btn btn-personalizado">
+                Ver Productos
+            </a>
+        </div>
+    </section>
 
-        </section>
+    <!-- QUIÉNES SOMOS -->
+    <section id="quienes" class="container p-5">
 
-        <aside>
-            <h3>Información Complementaria</h3>
-            <p>Promoción: 10% de descuento en tu primera compra.</p>
-            <p>Horario de atención: Lunes a Viernes de 08:00 a 18:00.</p>
-        </aside>
+        <h2 class="text-center mb-4">Quiénes Somos</h2>
 
-    </main>
+        <div class="row align-items-center">
+
+            <div class="col-md-6">
+                <img src="logo.png"
+                    alt="Equipo de trabajo"
+                    class="img-fluid rounded">
+            </div>
+
+            <div class="col-md-6">
+                <p>
+                    Somos un emprendimiento dedicado a ofrecer artículos
+                    decorativos y organizadores para el hogar.
+                </p>
+
+                <p>
+                    Nuestro objetivo es brindar productos de calidad
+                    que combinen elegancia, funcionalidad y comodidad.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- PRODUCTOS -->
+    <section id="productos" class="container p-5">
+
+        <h2 class="text-center mb-4">Nuestros Productos</h2>
+
+        <div class="row">
+
+            <article class="col-md-4 mb-4">
+                <div class="card h-100">
+                    <img src="lampara.png" class="card-img-top" alt="Lámpara">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Lámpara Decorativa</h5>
+                        <p class="card-text">Ideal para dar un toque moderno.</p>
+                    </div>
+                </div>
+            </article>
+
+            <article class="col-md-4 mb-4">
+                <div class="card h-100">
+                    <img src="organizador.png" class="card-img-top" alt="Organizador">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Organizador Multiuso</h5>
+                        <p class="card-text">Mantén tus espacios ordenados.</p>
+                    </div>
+                </div>
+            </article>
+
+            <article class="col-md-4 mb-4">
+                <div class="card h-100">
+                    <img src="canasta.png" class="card-img-top" alt="Canasta">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Canasta Decorativa</h5>
+                        <p class="card-text">Perfecta para almacenar objetos.</p>
+                    </div>
+                </div>
+            </article>
+
+            <article class="col-md-4 mb-4">
+                <div class="card h-100">
+                    <img src="cojines.png" class="card-img-top" alt="Cojines">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Cojines Elegantes</h5>
+                        <p class="card-text">Comodidad y estilo para tu sala.</p>
+                    </div>
+                </div>
+            </article>
+
+            <article class="col-md-4 mb-4">
+                <div class="card h-100">
+                    <img src="reloj.png" class="card-img-top" alt="Reloj">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Reloj Decorativo</h5>
+                        <p class="card-text">Diseño moderno y sofisticado.</p>
+                    </div>
+                </div>
+            </article>
+
+            <article class="col-md-4 mb-4">
+                <div class="card h-100">
+                    <img src="Florero.png" class="card-img-top" alt="Florero">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Florero Artesanal</h5>
+                        <p class="card-text">Elegancia para cualquier ambiente.</p>
+                    </div>
+                </div>
+            </article>
+
+        </div>
+
+    </section>
+
+    <!-- ASIDE -->
+    <aside class="container mb-5">
+        <h4>Promoción Especial</h4>
+        <p>
+            Obtén descuentos exclusivos en compras de varios productos.
+        </p>
+    </aside>
+
+    <!-- UBICACIÓN -->
+    <section id="ubicacion" class="container p-5">
+
+        <h2 class="text-center mb-4">Nuestra Ubicación</h2>
+<div class="text-center"> <p> Visítanos o encuentra nuestra ubicación en Google Maps. </p> <a href="https://maps.app.goo.gl/mfXY6GnDS4uzMBeb9" target="_blank" class="btn btn-personalizado"> Ver Ubicación </a> </div>
+        
+
+    </section>
+
+    <!-- CONTACTO -->
+    <section id="contacto" class="container p-5">
+
+        <h2 class="text-center mb-4">Contáctanos</h2>
+
+        <form>
+
+            <div class="mb-3">
+                <input type="text"
+                    class="form-control"
+                    placeholder="">
+            </div>
+
+            <div class="mb-3">
+                <input type="email"
+                    class="form-control"
+                    placeholder="Correo electrónico">
+            </div>
+
+            <div class="mb-3">
+                <input type="text"
+                    class="form-control"
+                    placeholder="Asunto">
+            </div>
+
+            <div class="mb-3">
+                <textarea
+                    class="form-control"
+                    rows="5"
+                    placeholder="Escribe tu mensaje"></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-personalizado">
+                Enviar Mensaje
+            </button>
+
+        </form>
+
+        <div class="text-center mt-4">
+
+            <a href="https://www.facebook.com/share/1DmFqMS2K7/" class="btn btn-primary m-2">
+                Facebook
+            </a>
+
+            <a href="https://www.tiktok.com/@distribuidora_az/photo/7597124039404047637?is_from_webapp=1&sender_device=pc&web_id=7653590571658888722" class="btn btn-dark m-2">
+                TikTok
+            </a>
+
+            <a href="https://youtube.com/shorts/I8HSng-c5KY?si=uACclxquvzKrywiv" class="btn btn-danger m-2">
+                YouTube
+            </a>
+
+        </div>
+
+    </section>
+
+</main>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 Hogar Elegante | Todos los derechos reservados.</p>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+```
 
 </body>
+
 </html>

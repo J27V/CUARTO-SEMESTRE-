@@ -1,0 +1,111 @@
+body{
+font-family: Arial, sans-serif;
+background-color: #f3e8ff; /* morado claro */
+color: #4c1d95; /* morado oscuro */
+margin: 0;
+padding: 0;
+}
+
+/* Encabezado */
+header{
+background-color: #c4b5fd;
+color: #4c1d95;
+text-align: center;
+padding: 50px;
+}
+
+/* Menú */
+.navbar{
+background-color: #6d28d9 !important;
+}
+
+/* Sección principal */
+.hero{
+background-color: #ede9fe;
+text-align: center;
+padding: 70px 20px;
+}
+
+.hero h2{
+color: #4c1d95;
+}
+
+/* Botones */
+.btn-personalizado{
+background-color: #8b5cf6;
+color: white;
+border: none;
+padding: 10px 20px;
+border-radius: 10px;
+}
+
+.btn-personalizado:hover{
+background-color: #6d28d9;
+color: white;
+}
+
+/* Tarjetas */
+.card{
+background-color: #ede9fe;
+border: 2px solid #c4b5fd;
+border-radius: 15px;
+box-shadow: 0 4px 10px rgba(76,29,149,0.15);
+transition: 0.3s;
+}
+
+.card:hover{
+transform: translateY(-5px);
+}
+
+.card-title{
+color: #4c1d95;
+}
+
+/* Aside */
+aside{
+background-color: #ddd6fe;
+color: #4c1d95;
+border-radius: 15px;
+padding: 20px;
+}
+
+/* Formularios */
+.form-control{
+border: 2px solid #c4b5fd;
+}
+
+.form-control:focus{
+border-color: #8b5cf6;
+box-shadow: 0 0 5px rgba(139,92,246,0.5);
+}
+
+/* Secciones */
+section{
+margin-top: 20px;
+}
+
+/* Footer */
+footer{
+background-color: #6d28d9;
+color: #f3e8ff;
+text-align: center;
+padding: 20px;
+}
+
+/* Responsive */
+@media (max-width:768px){
+
+header{
+    padding: 30px;
+}
+
+header h1{
+    font-size: 2rem;
+}
+
+.hero{
+    padding: 40px 15px;
+}
+
+}
+
