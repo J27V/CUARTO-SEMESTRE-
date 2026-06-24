@@ -117,6 +117,52 @@
     <section id="productos" class="container p-5">
 
         <h2 class="text-center mb-4">Nuestros Productos</h2>
+         <section class="container p-5">
+
+        <h2 class="text-center mb-4">Registro de Productos</h2>
+
+        <form id="formProducto">
+
+            <div class="mb-3">
+                <input type="text"
+                    id="nombre"
+                    class="form-control"
+                    placeholder="Nombre del producto">
+            </div>
+
+            <div class="mb-3">
+                <input type="text"
+                    id="descripcion"
+                    class="form-control"
+                    placeholder="Descripción">
+            </div>
+
+            <div class="mb-3">
+                <select id="categoria" class="form-control">
+                    <option value="">Seleccione una categoría</option>
+                    <option>Decoración</option>
+                    <option>Organización</option>
+                    <option>Iluminación</option>
+                    <option>Accesorios</option>
+                </select>
+            </div>
+
+            <button type="submit" class="btn btn-success">
+                Agregar Producto
+            </button>
+
+        </form>
+
+        <div id="mensaje" class="mt-3"></div>
+
+        <h4 class="mt-4">
+            Total de productos:
+            <span id="total">0</span>
+        </h4>
+
+        <div id="listaProductos" class="mt-4"></div>
+
+    </section>
 
         <div class="row">
 
@@ -266,7 +312,9 @@
 
 <!-- Bootstrap JS -->
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-```
+
+<!-- JavaScript Propio -->
+<script src="script.js"></script>
 
 </body>
 

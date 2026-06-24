@@ -1,111 +1,141 @@
+/* GENERAL */
 body{
-font-family: Arial, sans-serif;
-background-color: #f3e8ff; /* morado claro */
-color: #4c1d95; /* morado oscuro */
-margin: 0;
-padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f5f0ff;
+    color: #3d246c;
 }
 
-/* Encabezado */
+/* HEADER */
 header{
-background-color: #c4b5fd;
-color: #4c1d95;
-text-align: center;
-padding: 50px;
+    background: #5a189a;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
 }
 
-/* Menú */
+/* MENÚ */
 .navbar{
-background-color: #6d28d9 !important;
+    background-color: #3c096c !important;
 }
 
-/* Sección principal */
+.navbar-brand,
+.nav-link{
+    color: white !important;
+}
+
+.nav-link:hover{
+    color: #d8b4fe !important;
+}
+
+/* HERO */
 .hero{
-background-color: #ede9fe;
-text-align: center;
-padding: 70px 20px;
+    background: linear-gradient(135deg, #7b2cbf, #9d4edd);
+    color: white;
+    text-align: center;
+    padding: 80px 20px;
 }
 
-.hero h2{
-color: #4c1d95;
-}
-
-/* Botones */
+/* BOTÓN PERSONALIZADO */
 .btn-personalizado{
-background-color: #8b5cf6;
-color: white;
-border: none;
-padding: 10px 20px;
-border-radius: 10px;
+    background-color: #7b2cbf;
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 8px;
+    text-decoration: none;
 }
 
 .btn-personalizado:hover{
-background-color: #6d28d9;
-color: white;
+    background-color: #5a189a;
+    color: white;
 }
 
-/* Tarjetas */
+/* SECCIONES */
+section{
+    background-color: white;
+    border-radius: 12px;
+    margin-bottom: 25px;
+    box-shadow: 0 2px 8px rgba(90, 24, 154, 0.15);
+}
+
+/* TÍTULOS */
+h2, h3, h4{
+    color: #5a189a;
+    font-weight: bold;
+}
+
+/* TARJETAS DE PRODUCTOS */
 .card{
-background-color: #ede9fe;
-border: 2px solid #c4b5fd;
-border-radius: 15px;
-box-shadow: 0 4px 10px rgba(76,29,149,0.15);
-transition: 0.3s;
+    border: none;
+    box-shadow: 0 2px 8px rgba(90, 24, 154, 0.15);
+    transition: 0.3s;
 }
 
 .card:hover{
-transform: translateY(-5px);
+    transform: translateY(-5px);
 }
 
 .card-title{
-color: #4c1d95;
+    color: #5a189a;
 }
 
-/* Aside */
+/* IMÁGENES DE PRODUCTOS */
+.card-img-top{
+    height: 250px;
+    object-fit: cover;
+}
+
+/* ASIDE */
 aside{
-background-color: #ddd6fe;
-color: #4c1d95;
-border-radius: 15px;
-padding: 20px;
+    background-color: #e9d5ff;
+    border-left: 6px solid #7b2cbf;
+    padding: 20px;
+    border-radius: 10px;
 }
 
-/* Formularios */
+/* FORMULARIOS */
 .form-control{
-border: 2px solid #c4b5fd;
+    border: 1px solid #c77dff;
 }
 
 .form-control:focus{
-border-color: #8b5cf6;
-box-shadow: 0 0 5px rgba(139,92,246,0.5);
+    border-color: #7b2cbf;
+    box-shadow: 0 0 5px rgba(123,44,191,0.4);
 }
 
-/* Secciones */
-section{
-margin-top: 20px;
-}
-
-/* Footer */
+/* FOOTER */
 footer{
-background-color: #6d28d9;
-color: #f3e8ff;
-text-align: center;
-padding: 20px;
+    background-color: #3c096c;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
 }
 
-/* Responsive */
-@media (max-width:768px){
-
-header{
-    padding: 30px;
+/* BOTONES REDES */
+.btn-primary{
+    background-color: #7b2cbf;
+    border: none;
 }
 
-header h1{
-    font-size: 2rem;
+.btn-primary:hover{
+    background-color: #5a189a;
 }
 
-.hero{
-    padding: 40px 15px;
+.btn-dark{
+    background-color: #5a189a;
+    border: none;
 }
 
+.btn-dark:hover{
+    background-color: #3c096c;
 }
 
+.btn-danger{
+    background-color: #9d4edd;
+    border: none;
+}
+
+.btn-danger:hover{
+    background-color: #7b2cbf;
+}
